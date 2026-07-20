@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gtw2pre"
+version = "0.1.0"
+description = "Preprocessor that builds GTW2 input files from JSON descriptions of geology, well design and simulation settings"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Damian Janiga" }]
+
+[project.scripts]
+gtw2pre = "gtw2pre.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gtw2pre*"]

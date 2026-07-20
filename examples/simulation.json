@@ -1,0 +1,37 @@
+{
+  "parameters": {
+    "verbose": 0,
+    "case_name": "example-res",
+    "fluid": "CONST",
+    "r_max": 100,
+    "nr_nodes": 50,
+    "nz_extra": 10,
+    "length_extra": 10
+  },
+
+  "mesh": {
+    "cell_length": 50.0
+  },
+
+  "time_stepping": {
+    "unit": "days",
+    "t_begin": 0,
+    "t_end": 10000,
+    "dt_min": 1,
+    "dt_first": 1,
+    "dt_max": 100,
+    "dt_factor": 1.2
+  },
+
+  "output_times": {
+    "unit": "days",
+    "times": [1, 10, 100, 1000, 10000]
+  },
+
+  "injection_history": {
+    "unit": "days",
+    "entries": [
+      { "time": 0, "rate": 8.8, "temp_in": 45.0, "pres_in": 40e5 }
+    ]
+  }
+}

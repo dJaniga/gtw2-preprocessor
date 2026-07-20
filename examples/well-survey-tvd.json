@@ -1,0 +1,54 @@
+{
+  "survey": [
+    { "md": 0,    "tvd": 0.0 },
+    { "md": 2500, "tvd": 2500.0 },
+    { "md": 2650, "tvd": 2648.9 },
+    { "md": 2800, "tvd": 2790.8 },
+    { "md": 2950, "tvd": 2918.5 },
+    { "md": 3100, "tvd": 3024.3 },
+    { "md": 3250, "tvd": 3101.3 },
+    { "md": 3400, "tvd": 3145.1 },
+    { "md": 3550, "tvd": 3158.1 },
+    { "md": 6000, "tvd": 3158.1 }
+  ],
+
+  "casing_program": [
+    { "to_md": 3550, "casing": "cased" },
+    { "casing": "open-hole", "cell_length": 100.0 }
+  ],
+
+  "casings": {
+    "cased": {
+      "dr_tube":    0.050,
+      "dr_wall":    0.015,
+      "dr_annulus": 0.01585,
+      "dr_layer1":  0.00805,
+      "dr_layer2":  0.010,
+      "dr_layer3":  0.010,
+      "roughness":  0.0,
+      "props_wall":   "wall",
+      "props_layer1": "casing",
+      "props_layer2": "cement",
+      "props_layer3": "rock"
+    },
+    "open-hole": {
+      "dr_tube":    0.050,
+      "dr_wall":    0.015,
+      "dr_annulus": 0.01585,
+      "dr_layer1":  0.00805,
+      "dr_layer2":  0.010,
+      "dr_layer3":  0.010,
+      "roughness":  0.0,
+      "props_wall":   "wall",
+      "props_layer1": "casing",
+      "props_layer2": "rock",
+      "props_layer3": "rock"
+    }
+  },
+
+  "materials": {
+    "wall":   { "heat_cond": 0.1,  "heat_cap": 300.0, "density": 250.0 },
+    "casing": { "heat_cond": 43.0, "heat_cap": 466.0, "density": 8000.0 },
+    "cement": { "heat_cond": 0.8,  "heat_cap": 880.0, "density": 1900.0 }
+  }
+}

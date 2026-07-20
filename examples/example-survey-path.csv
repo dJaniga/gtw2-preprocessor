@@ -1,0 +1,13 @@
+md,tvd,horizontal_displacement,section,layer,rock
+0,0,0,,,
+1200.000,1200.000,0.000,survey-1,Overburden,shale
+2500.000,2500.000,0.000,survey-1,Rotliegend,sandstone
+2600.735,2600.000,12.145,survey-2,Rotliegend,sandstone
+2650.000,2648.906,18.085,survey-2,Carbonates,limestone
+2800.000,2790.849,66.583,survey-3,Carbonates,limestone
+2950.000,2918.472,145.402,survey-4,Carbonates,limestone
+3100.000,3024.276,251.729,survey-5,Carbonates,limestone
+3250.000,3101.339,380.420,survey-6,Carbonates,limestone
+3400.000,3145.087,523.898,survey-7,Carbonates,limestone
+3550.000,3158.144,673.329,survey-8,Carbonates,limestone
+6000.000,3158.144,3123.329,survey-9,Carbonates,limestone

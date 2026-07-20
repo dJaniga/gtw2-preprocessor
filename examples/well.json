@@ -1,0 +1,42 @@
+{
+  "trajectory": [
+    { "name": "vertical",  "type": "vertical",   "length": 3000.0, "casing": "cased" },
+    { "name": "build",     "type": "slanted",    "length": 1200.0, "inclination": 60.0, "casing": "cased" },
+    { "name": "lateral",   "type": "horizontal", "length": 2500.0, "casing": "open-hole", "cell_length": 100.0 }
+  ],
+
+  "casings": {
+    "cased": {
+      "dr_tube":    0.050,
+      "dr_wall":    0.015,
+      "dr_annulus": 0.01585,
+      "dr_layer1":  0.00805,
+      "dr_layer2":  0.010,
+      "dr_layer3":  0.010,
+      "roughness":  0.0,
+      "props_wall":   "wall",
+      "props_layer1": "casing",
+      "props_layer2": "cement",
+      "props_layer3": "rock"
+    },
+    "open-hole": {
+      "dr_tube":    0.050,
+      "dr_wall":    0.015,
+      "dr_annulus": 0.01585,
+      "dr_layer1":  0.00805,
+      "dr_layer2":  0.010,
+      "dr_layer3":  0.010,
+      "roughness":  0.0,
+      "props_wall":   "wall",
+      "props_layer1": "casing",
+      "props_layer2": "rock",
+      "props_layer3": "rock"
+    }
+  },
+
+  "materials": {
+    "wall":   { "heat_cond": 0.1,  "heat_cap": 300.0, "density": 250.0 },
+    "casing": { "heat_cond": 43.0, "heat_cap": 466.0, "density": 8000.0 },
+    "cement": { "heat_cond": 0.8,  "heat_cap": 880.0, "density": 1900.0 }
+  }
+}

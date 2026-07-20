@@ -1,0 +1,18 @@
+{
+  "surface_temperature": 11.0,
+  "geothermal_gradient": 0.0325,
+
+  "layers": [
+    { "name": "Overburden",  "rock": "shale",     "top": 0.0,    "bottom": 1200.0 },
+    { "name": "Rotliegend",  "rock": "sandstone", "top": 1200.0, "bottom": 2600.0, "geothermal_gradient": 0.030 },
+    { "name": "Carbonates",  "rock": "limestone", "top": 2600.0, "bottom": 3800.0 },
+    { "name": "Zechstein",   "rock": "salt",      "top": 3800.0, "bottom": 5200.0, "geothermal_gradient": 0.020 }
+  ],
+
+  "rocks": {
+    "shale":     { "heat_cond": 2.1, "heat_cap": 900.0,  "density": 2500.0, "darcy_flux": 0.0 },
+    "sandstone": { "heat_cond": 3.0, "heat_cap": 830.0,  "density": 2650.0, "darcy_flux": 0.0 },
+    "limestone": { "heat_cond": 2.8, "heat_cap": 850.0,  "density": 2710.0, "darcy_flux": 0.0 },
+    "salt":      { "heat_cond": 5.5, "heat_cap": 880.0,  "density": 2160.0, "darcy_flux": 0.0 }
+  }
+}
